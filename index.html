@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="output.css">
+    <title>Note_UI_try_js</title>
+    
+   <!-- i used for .dark class -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class', 
+    }
+  </script>
+
+</head>
+<body class="flex flex-col items-center min-h-screen p-6 bg-white text-black dark:bg-gray-900 dark:text-white">
+    <!-- title -->
+     <h1 class="font-semibold text-2xl mb-6">Note App</h1>
+     <!-- headding conatiner -->
+     <div class="flex flex-wrap justify-center  gap-3  mb-8 ">
+        <!-- input-bar -->
+         <div class="flex-1">
+            
+            <input id="input" class="w-full border border-blue-400 rounded-md px-4 py-3 text-blue-700 placeholder-blue-400 focus:outline-none" type="text" placeholder="Write your task here... ">
+
+         </div>
+
+         <!-- filter -->
+          <div class="w-full sm:w-auto flex justify-center flex-row gap-3">
+         <!-- <select class="bg-blue-500 text-white px-4 py-2 rounded-md font-semibold hover:bg-blue-600 focus:outline-none cursor-pointer w-full sm:w-auto" name="" id="">
+            <option value="">All</option>
+            <option value="">Complete</option>
+            <option value="">Incomplete</option>
+         </select> -->
+
+         <!-- add button -->
+         <button id="butn" class="bg-blue-500 text-white  md:px-4 md:py-2 p-3 rounded-md hover:bg-blue-600 cursor-pointer ">
+            Add   
+        </button>
+
+         <!-- theme button -->
+        <button id="theme" class="bg-blue-500 text-white  md:px-4 md:py-2 p-3 rounded-md hover:bg-blue-600 cursor-pointer ">
+            <img src="icons8-dark-mode-32.png" alt="" id="theme-icon">
+        </button>
+        </div>
+    
+        <!-- add new botton only visible for small device -->
+        <!-- <button class="md:hidden sm:hidden bg-blue-500 text-white px-4 py-2 rounded-md hover:bg-blue-600 font-semibold w-full cursor-pointer">Add new note +</button> -->
+
+     </div>
+
+     <!-- list -->
+      <ul class="w-full max-w-xl space-y-4" id="list">
+        <!-- <li class="flex items-center border-b border-blue-400 pb-2 ">
+            <input type="checkbox" class="mr-3 w-5 h-5 text-blue-600 cursor-pointer"/>
+            <span class="font-semibold text-blue-800">Vacation Planing</span>
+        </li>
+     
+     
+        <li class="flex items-center border-b border-blue-400 pb-2">
+            <input type="checkbox" class="mr-3 w-5 h-5 text-blue-600 cursor-pointer"/>
+            <span class="font-semibold text-blue-800">Capsitech Training</span>
+        </li>
+     
+        <li class="flex items-center border-b border-blue-400 pb-2">
+            <input type="checkbox" class="mr-3 w-5 h-5 text-blue-600 cursor-pointer"/>
+            <span class="font-semibold text-blue-800">Note App</span>
+        </li> -->
+      </ul>
+
+      <!-- add button -->
+       <div class="items-end">
+       <button class="hidden md:hidden bg-blue-500 text-white rounded-full w-12 h-12 flex items-center justify-center text-xl shadow-lg hover:bg-blue-600 cursor-pointer absolute bottom-10 right-10">+
+       </button>
+       </div>
+
+
+
+
+
+
+
+
+
+    
+    <script src="main.js"></script>
+</body>
+</html>
